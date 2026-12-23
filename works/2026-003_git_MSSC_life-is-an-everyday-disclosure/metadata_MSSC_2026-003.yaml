@@ -1,0 +1,35 @@
+protocol: "HAC-3.0"
+work_id: "2026-003"
+title: "Life is an everyday disclosure"
+creator: "MSSC"
+copyright: "© 2026 MSSC. All Rights Reserved."
+
+anchor:
+  date: "2026-12-17"
+  local_time: "15:33"
+  timezone: "UTC+8"
+  documentation_date: "2026-12-20"
+  documentation_local_time: "14:42"
+  documentation_timezone: "JST (UTC+9)"
+  atmosphere: "Very windy and cold (Creation: 2026-12-17) / Brisk winter sunlight, gusty wind near freezing (Documentation: 2026-12-20)"
+  ambient_temperature_celsius: 3
+  apparent_temperature_celsius: -4
+  local_aqi: "58"
+  schumann_resonance_hz: "7.26"
+
+medium_and_materials:
+  category: "Installation on paper (Graphite drawing, assembled paper, found plastic & Dieffenbachia picta roots)"
+  dimensions: "297 mm × 420 mm"
+  format: "JPEG High-Resolution Photographic Documentation (Metadata Stripped)"
+  documentation_process: "Physical work created on 2026-12-17 (15:33 UTC+8); photographed in natural outdoor light on 2026-12-20 (14:42 JST) near 0°C (AQI 18, Schumann 7.83 Hz) and edited in an iPhone app."
+
+ipfs_encapsulation:
+  directory_cid: "bafybeihcmtpxmrirabfiae3c6kwswxlpqxgjxmgglwohflxxfepwr7cihq"
+  archive_car_cid: "QmYtJcR965J6LHKzybujhy9c67vvU6F1RkGgtFpnNywCVn"
+
+rights_and_access:
+  license_model: "All Rights Reserved — Fair, Curatorial & Academic Access"
+  prohibited_uses:
+    - "Commercial exploitation, paid exhibition, or unauthorized licensing"
+    - "NFT or blockchain token minting"
+    - "Automated scraping and AI/ML model training"

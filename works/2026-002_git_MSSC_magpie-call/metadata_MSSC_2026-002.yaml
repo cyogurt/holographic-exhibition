@@ -1,0 +1,63 @@
+protocol: "HAC-3.0"
+archival_intentionality:
+  - "#HolographicArtCollection"
+  - "#HAC"
+
+anchor:
+  id: "2026-002"
+  title: "Hearing a Magpie’s Call on a Winter Afternoon"
+  creator: "MSSC"
+  date: "2026-12-13"
+  local_time: "15:42:00"
+  timezone: "UTC+8"
+  geographic_coordinates: "Omitted (Withheld for privacy and regulatory compliance)"
+  atmosphere: "Cold winter afternoon"
+  ambient_temperature_celsius: 1
+  local_aqi: 39
+  schumann_resonance_hz: 7.72
+  acoustic_presence: "Eurasian Magpie (Pica pica)"
+  category: "Holographic Soundscape & Environmental Field Record"
+
+medium_and_materials:
+  category: "Holographic Soundscape & Environmental Field Record"
+  format: "M4A Audio"
+
+ipfs_encapsulation:
+  directory_cid: "bafybeibpicakbf7p5t2naxcbzu62jznkhvwam5ok7csj4ooko3fat2fz3q"
+  archive_car_cid: "QmfWQBWfNYFHr2DJZSyxB89Uw9HPvpSXepsuqgUVm8XrdU"
+
+files:
+  - name: "2026-002_MSSC_magpie-call.m4a"
+    role: "primary_holographic_medium"
+    format: "M4A Audio"
+    sanitization_status: "EXIF/GPS/Device Metadata Stripped"
+  - name: "README_MSSC_2026-002.md"
+    role: "human_readable_archival_overview"
+    format: "Markdown"
+  - name: "metadata_MSSC_2026-002.yaml"
+    role: "machine_readable_holographic_metadata"
+    format: "YAML"
+
+archival_description: >
+  Hearing a magpie’s call on a winter afternoon. This holographic spatiotemporal
+  record preserves an unhurried encounter of perceptual resonance between me, a
+  human listener and a Eurasian Magpie (Pica pica) during a cold winter afternoon.
+  Rather than isolating the bird as an acoustic specimen or anchoring the moment
+  to a fixed geographic grid, the documentation retains the atmospheric fullness
+  of the encounter—integrating ambient thermal conditions, air clarity,
+  geomagnetic resonance, and focused auditory presence.
+
+rights_and_governance:
+  copyright: "© 2026 MSSC. All Rights Reserved."
+  governance_model: "Fair, Curatorial & Academic Access"
+  creator_exclusive_rights:
+    - "Sole economic and moral rights across all media and future forms of expression"
+    - "Exclusive right to mint unauthorized-free blockchain artworks/NFTs, publish monographs, or enter commercial partnerships"
+  permitted_uses:
+    - "Personal non-commercial listening, study, and decentralized IPFS pinning"
+    - "Curatorial commentary, press review, and academic citation with attribution to MSSC, HAC 2026-002, and canonical CID/URL"
+    - "Non-commercial classroom teaching and public-interest cultural presentation with attribution"
+  prohibited_third_party_uses:
+    - "Commercial exploitation, licensing, paid exhibition, or unauthorized NFT/token minting"
+    - "AI/ML model training, dataset scraping, or generative voice/sound modeling"
+    - "File tampering, metadata falsification, or removal of creator attribution"

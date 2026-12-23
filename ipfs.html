@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noai, noimageai">
+  <title>IPFS &amp; CID Guide — MSSC Holographic Exhibition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <nav class="site-nav">
+      <a href="index.html">Exhibition</a>
+      <a href="philosophy.html">Philosophy</a>
+      <a href="ipfs.html" class="active">IPFS / CID</a>
+      <a href="rights.html">Rights &amp; Usage</a>
+    </nav>
+
+    <article class="philosophy-article">
+      <header class="philosophy-header">
+        <h1>IPFS &amp; Dual-CID Archival Guide</h1>
+        <p class="work-id">Content-Addressed Verification &amp; Retrieval Specification &middot; HAC 3.0</p>
+      </header>
+
+      <section class="philosophy-section">
+        <h2>1. What is a CID?</h2>
+        <p>A <strong>CID (Content Identifier)</strong> is a permanent cryptographic fingerprint generated directly from the exact binary contents of a file or folder on the InterPlanetary File System (IPFS). Unlike conventional web URLs that point to a specific company's server location—and break when a platform shuts down or moves files—a CID addresses the artwork itself by its mathematical integrity. If even a single byte or pixel changes, the CID changes completely.</p>
+        <p>Within the Holographic Art Collection (HAC 3.0), each encapsulated work uses a <strong>Dual-CID structure</strong> as a Transitional Capsule:</p>
+        <p><strong>Directory CID:</strong> Generated locally via the open IPFS protocol from the unpacked master folder (containing the lossless media file, unedited archival note, and static metadata without self-referential hashes). Once created, the master folder is locked byte-for-byte for public cryptographic verification.</p>
+        <p><strong>Archive .car CID:</strong> A Content Addressable aRchive (<code>.car</code>) bundle pinned on always-online distributed nodes (such as Filebase or Pinata). This ensures continuous global availability independent of the artist's personal local hardware being online.</p>
+      </section>
+
+      <section class="philosophy-section">
+        <h2>2. Who Uses These CIDs?</h2>
+        <p><strong>Visitors &amp; Readers:</strong> To view or listen to the unedited master files directly through any public IPFS gateway without relying on centralized social platforms.</p>
+        <p><strong>Scholars, Educators &amp; Critics:</strong> To cite an immutable, timestamped primary source in research, lectures, and critical reviews with mathematical certainty that the referenced work has not been altered.</p>
+        <p><strong>Art Practitioners &amp; Archivists:</strong> To inspect the open-protocol preservation structure and verify how independent creators maintain technological sovereignty.</p>
+        <p><strong>Collectors &amp; Institutional Stewards:</strong> To retrieve complete, intact archival bundles and cross-check provenance against the artist's locked master fingerprint.</p>
+      </section>
+
+      <section class="philosophy-section">
+        <h2>3. How to Use a CID</h2>
+        <p><strong>Direct Browser Verification (No Software Required):</strong> Click the <code>[Verify ↗]</code> or <code>[Retrieve ↗]</code> link next to any CID on a work's page, or paste a Directory CID after any public IPFS gateway address (for example: <code>https://ipfs.io/ipfs/&lt;CID&gt;</code> or <code>https://dweb.link/ipfs/&lt;CID&gt;</code>) to browse and download the original files.</p>
+        <p><strong>Local Node Retrieval &amp; Pinning (IPFS Desktop / CLI):</strong> Open IPFS Desktop or your terminal, paste either the <code>Directory CID</code> or <code>Archive .car CID</code> into the search/import bar, and pin the content to your own node to help co-preserve the archive.</p>
+        <p><strong>Unpacking an Archive <code>.car</code> Bundle:</strong> After downloading a <code>.car</code> file via its Archive CID, unpack it locally using standard open-source IPFS tools (such as <code>ipfs dag import</code> or <code>npx ipfs-car unpack</code>) to restore the complete original master directory structure.</p>
+        <p><em>Note on Progressive Archiving: Works enter the exhibition progressively. An entry may initially exist as verified master files in this Git repository, with its Directory CID and Archive .car CID mounted incrementally as encapsulation completes.</em></p>
+      </section>
+    </article>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 MSSC. All Rights Reserved. &middot; <a href="https://substack.com/@holographicartcollection" target="_blank" rel="noopener noreferrer">Substack (@holographicartcollection)</a></p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+Copyright (c) 2026 MSSC. All Rights Reserved.
+
+Holographic Art Collection (HAC) / Full-Human Art Life (FHAL) 3.0
+
+All artworks, texts, audio recordings, visual scans, metadata, archival
+structures, and source code in this repository are the intellectual property
+of MSSC.
+
+FAIR & NON-COMMERCIAL USE:
+Standard personal viewing and listening, critical commentary, curatorial and
+press reviews, academic citation, educational teaching, non-commercial
+public-interest presentation, and decentralized IPFS pinning are welcomed with
+clear attribution to MSSC and the canonical work identifier or CID.
+
+RESTRICTIONS:
+Without prior written permission from MSSC, no part of this repository or its
+works may be:
+1. Sold, licensed, monetized, or used in commercial products, paid exhibitions,
+   or advertising;
+2. Minted as NFTs or tokenized on any blockchain;
+3. Altered, remixed, or redistributed as standalone media files outside their
+   canonical context;
+4. Scraped, harvested, data-mined, or ingested into any artificial intelligence
+   or machine learning training dataset.
