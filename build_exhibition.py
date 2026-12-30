@@ -417,7 +417,13 @@ def build_work_page(work_folder: Path) -> Optional[Dict[str, Any]]:
     )
 
     ipfs_section = build_cid_section(dir_cid, car_cid)
-    excerpt_html = "\n".join(f"      <p>{html.escape(p)}</p>" for p in excerpts)
+    excerpt_parts = []
+    for p in excerpts:
+        if p.startswith("### "):
+            excerpt_parts.append(f"      <h3>{html.escape(p[4:].strip())}</h3>")
+        else:
+            excerpt_parts.append(f"      <p>{html.escape(p)}</p>")
+    excerpt_html = "\n".join(excerpt_parts)
 
     page_html = f"""<!DOCTYPE html>
 <html lang="en">

@@ -1,0 +1,67 @@
+protocol: "HAC-3.0"
+archival_intentionality:
+  - "#HolographicArtCollection"
+  - "#HAC"
+
+work_id: "2026-004"
+title: "My Encounter with Upupa epops"
+creator: "MSSC"
+copyright: "© 2026-2027 MSSC. All Rights Reserved."
+
+anchor:
+  id: "2026-004"
+  title: "My Encounter with Upupa epops"
+  creator: "MSSC"
+  date: "2026-12-28"
+  geographic_coordinates: "Omitted (Withheld for privacy and regulatory compliance)"
+  atmosphere: "Warm winter day; very bright, almost white winter sun"
+  ambient_temperature_celsius: 5
+  local_aqi: 38
+  schumann_resonance_hz: 7.8
+  ecological_presence: "Eurasian Hoopoe (Upupa epops)"
+  category: "Cross-media entry pairing an acrylic abstract painting with an ecological field note"
+
+medium_and_materials:
+  category: "Cross-media entry (Acrylic abstract painting + plain-text ecological field note)"
+  dimensions: "Intentionally omitted (Experiential and perceptual equivalence prioritized over paper size)"
+  format: "JPEG High-Resolution Photographic Documentation (Metadata Stripped) + Plain-Text Markdown"
+  documentation_process: "Acrylic abstract painting created in direct intuitive response to a close-range encounter with Upupa epops on 2026-12-28; photographed and stripped of all EXIF/GPS/device metadata prior to archival entry."
+
+ipfs_encapsulation:
+  directory_cid: ""
+  archive_car_cid: ""
+
+files:
+  - name: "2026-004_MSSC_my-encounter-with-upupa-epops.jpeg"
+    role: "primary_visual_documentation"
+    format: "JPEG Image"
+    sanitization_status: "EXIF/GPS/Device Metadata Stripped"
+  - name: "README_MSSC_2026-004.md"
+    role: "human_readable_archival_overview"
+    format: "Markdown"
+  - name: "metadata_MSSC_2026-004.yaml"
+    role: "machine_readable_holographic_metadata"
+    format: "YAML"
+
+archival_description: >
+  My Encounter with Upupa epops. A cross-media entry pairing an acrylic abstract
+  painting with an ecological field note from December 28, 2026. Physical
+  dimensions are intentionally omitted so that visual and lived perceptual
+  experience remain the primary anchor, bound together with ambient winter
+  coordinates (5°C, AQI 38, Schumann resonance 7.8 Hz) as a durable holographic
+  record for future humanity.
+
+rights_and_access:
+  copyright: "© 2026-2027 MSSC. All Rights Reserved."
+  governance_model: "Fair, Curatorial & Academic Access"
+  creator_exclusive_rights:
+    - "Sole economic and moral rights across all media and future forms of expression"
+    - "Exclusive right to independently mint blockchain artworks/NFTs, publish print monographs or catalogues, and enter into institutional or commercial partnerships"
+  permitted_uses:
+    - "View, study, and pin the immutable decentralized bundle for personal aesthetic appreciation, academic study, or long-term decentralized preservation"
+    - "Curatorial review, press, and academic citation with clear attribution to MSSC, HAC 2026-004, and canonical CID or exhibition URL"
+    - "Non-commercial classroom teaching, academic lectures, and public-interest cultural exhibitions with prominent attribution to MSSC"
+  prohibited_uses:
+    - "Commercial exploitation, selling, licensing, paid exhibition, or unauthorized NFT/blockchain token minting"
+    - "Incorporating artwork imagery or personal narrative into proprietary or commercial AI/ML training datasets or generative visual models"
+    - "Tampering with visual files, falsifying spatiotemporal metadata or timestamps, removing creator moniker, or misattribution"

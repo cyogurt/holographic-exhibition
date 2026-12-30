@@ -33,13 +33,13 @@
 ## 3. Curatorial Note & Ecological Field Note
 
 <!-- EXHIBITION_EXCERPT_START -->
-Curatorial Note on Dimensional Sovereignty (2026-004)
+### Curatorial Note on Dimensional Sovereignty (2026-004)
 
 Physical dimensions are intentionally omitted. This painting is the direct, intuitive processing of my encounter with Upupa epops. The size of the paper is unimportant; the visual experience itself—equivalent to my lived experience—is what matters.
 
-Together, the visual capture, the ecological field note, and the environmental parameters form a complete holographic record. They will endure across future centuries and convey their full message when retrieved—allowing future humanity to experience or reconstruct the work at whatever scale their holographic technology provides.
+Together, the painting image, the ecological field note, and the environmental parameters form a complete holographic record. They will endure across future centuries and convey their full message when retrieved—allowing future humanity to experience or reconstruct the painting at whatever scale their holographic technology provides.
 
-Ecological Field Note — December 28, 2026
+### Ecological Field Note — December 28, 2026
 
 I had a close encounter with a bird rarely seen in my neighborhood. The last time I met this species was last winter. It is Upupa epops.
 
